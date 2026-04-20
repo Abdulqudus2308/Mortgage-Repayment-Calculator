@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+* {
+	padding: 0px;
+	margin: 0px;
+	box-sizing: border-box;
+	font-family: "Plus Jakarta Sans", sans-serif;
+
+}
+body {
+	background-color: hsl(202, 86%, 94%);
+}
+
+.float-container > * {
+		float: left;
+}
+.float-container::after {
+	content: "";
+	display: block;
+	clear: left;
+}
+main {
+	background-color: hsl(0, 0%, 100%);
+	width: 80%;
+	max-width: 700px;
+	margin: 50px auto;
+	min-height: 400px;
+}
+main > section {
+	width: 50%;
+}
+.baba, .result-shown {
+	background-color: hsl(202, 55%, 16%);
+	text-align: center;
+	color:  hsl(0, 0%, 100%);
+	padding: 20px;
+	min-height: inherit;
+	border-bottom-left-radius: 50px;
+	border-bottom-right-radius: 10px;
+	border-top-right-radius: 10px;
+}
+
+.baba > h2 {
+	margin: 20px 0px;
+	font-size: 1.2rem;
+}
+.baba > p {
+	font-size: 0.8rem;
+	color:  hsl(203, 41%, 72%);
+}
+.form-section {
+	padding: 20px;
+	border-bottom-left-radius: 10px;
+}
+form > .float-container > h2 {
+	font-size: 1.1rem;
+	color: hsl(202, 55%, 16%);
+}
+form > div {
+	margin: 10px 0px;
+}
+form > .float-container > button {
+	float: right;
+	background: transparent;
+	border: none;
+	text-decoration: underline;
+	font-size: 0.7rem;
+	color: hsl(202, 55%, 16%);
+	margin-top: 4px;
+}
+.input-container {
+	border: 1px solid hsl(200, 26%, 54%);
+}
+.input-container > span {
+	background-color: hsl(202, 86%, 94%);
+	padding: 7px;
+	display: inline-block;
+	font-size: 0.8rem;
+	font-weight: 500;
+}
+.input-container > input {
+	padding: 7px 5px;
+	width: calc(100% - 26.8px);
+	border: none;
+	padding-left: 15px;
+	outline: none;
+}
+.float-container > article {
+	width: 46%;
+}
+.float-container > article:first-child {
+	margin-right: 8%;
+}
+article:first-child > span {
+	width: 40%;
+}
+article:first-child .input-container > input {
+	width: 60%;
+}
+article:last-child .input-container > input {
+	width: calc(100% - 30px);
+}
+.mortgage-label {
+	display: block;
+	padding: 6px 10px;
+	border:1px solid hsl(200, 26%, 54%);
+	margin: 5px 0px;
+	border-radius: 5px;
+	 
+}
+.mortgage-label  > span {
+	font-weight: 600;
+	font-size: 0.8rem;
+	margin-left: 10px;
+	display: inline-block;
+}
+label:not(.mortgage-label), .label {
+	font-size: 0.7rem;
+	color: hsl(200, 24%,40%);
+	margin-bottom: 5px;
+	display: inline-block;
+}
+form > button {
+	background-color:  hsl(61, 70%, 52%);
+	padding: 10px 20px;
+	border-radius: 20px;
+	border: none;
+	margin-top: 15px;
+	cursor: pointer;
+}
+form > button > span {
+	font-weight: 700;
+	display: inline-block;
+	padding-left: 5px;
+	
+}
+form > button >img {
+	height: 16px;
+	
+}
+input[type="radio"]:checked {
+	border: 2px solid red;
+}
+/* .input-container > input:focus {
+	border: 5px solid hsl(61, 70%, 52%);
+} */
+.result-shown {
+	text-align: left;
+	padding: 25px;
+	background-color: hsl(202, 55%, 16%);
+	display:none;
+}
+.result-shown > h3 {
+	font-size: 1rem;
+}
+.result-shown  p {
+	font-size: 0.7rem;
+	color: hsl(203, 41%, 72%);
+	padding: 15px 0px;
+}
+.result-shown > div {
+	background-color: hsl(202, 55%, 10%);
+	padding: 20px;
+	border-top: 5px solid hsl(61, 70%, 52%);
+	border-radius: 10px;
+} 
+.result-shown > div p {
+	padding: 10px 0px;
+}
+.result-shown > div h1 {
+	color: hsl(61, 70%, 52%);
+	font-size: 2rem;
+	padding: 15px  0px 20px;
+}
+.result-shown hr {
+	margin-bottom: 20px;
+}
+#term-payment {
+	color: hsl(0, 0%, 100%);
+	font-size: 1rem;
+	font-weight: 900;
+	margin: 8px 0px;
+}
+div:has( > input:focus) {
+	border: 1px solid hsl(61, 70%, 52%);
+}
+div:has( > input:focus) > span {
+	background-color: hsl(61,70%, 52%);
+}
+p.error {
+	color:red;
+	font-size: 0.7rem;
+	display: none;
+}
+@media screen and (max-width: 550px) { 
+	.float-container > * {
+		float:none;
+		width:100%;
+	}
+	form > .float-container > button {
+		margin-right:170px;
+		padding-bottom: 15px;
+	}
+	.float-container > article {
+        width: 100%; 
+        margin-right: 0; 
+    }
+
+    .input-container > input {
+        width: 85%; 
+    }
+
+    article:first-child > span {
+        width: 100%; 
+	}
+    article:first-child .input-container > input {
+        width: 85%;
+    }
+
+    article:last-child .input-container > input {
+        width: 100%;
+    } 
+
+	form > button {
+		width:100%;
+		display: flex;
+	}
+	form > button > span {
+		margin-right: 50px;
+		width:50%
+	}
+	form > button > img {
+		width: 50%;
+		
+	}
+	.baba, .result-shown {
+		border-bottom-left-radius: 0px;
+		border-bottom-right-radius: 0px;
+		border-top-right-radius: 0px;
+		text-align: center;
+}	
+	article:last-child .input-container > input {
+	width: 100% ;
+	display: block;
+}
+.result-shown {
+	padding: 0px 70px;
+}
+.result-shown > h3 {
+	text-align: left;
+	padding-top: 20px;
+}
+.baba > p {
+	padding: 0px 70px;
+}
+}
